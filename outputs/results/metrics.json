@@ -1,0 +1,46 @@
+{
+  "method": "vanilla",
+  "alpha": 0.1,
+  "tau": 0.7505150437355042,
+  "empirical_coverage": 0.9275549805950841,
+  "avg_set_size": 2.8421733505821476,
+  "conditional_coverage": {
+    "class_0": 1.0,
+    "class_1": 0.8691099476439791,
+    "class_2": 0.9714285714285714,
+    "LOW": 1.0,
+    "MEDIUM": 0.8691099476439791,
+    "HIGH": 0.9714285714285714
+  },
+  "ece": 0.15354609250405474,
+  "singleton_rate": 0.0,
+  "null_rate": 0.0,
+  "full_set_rate": 0.8421733505821475,
+  "baseline_argmax_accuracy": 0.2445019404915912,
+  "efficiency_curve": [
+    {
+      "alpha": 0.05,
+      "coverage": 0.9663648124191462,
+      "avg_set_size": 2.926261319534282,
+      "method": "vanilla"
+    },
+    {
+      "alpha": 0.1,
+      "coverage": 0.9275549805950841,
+      "avg_set_size": 2.8421733505821476,
+      "method": "vanilla"
+    },
+    {
+      "alpha": 0.15,
+      "coverage": 0.8926261319534282,
+      "avg_set_size": 2.758085381630013,
+      "method": "vanilla"
+    },
+    {
+      "alpha": 0.2,
+      "coverage": 0.851228978007762,
+      "avg_set_size": 2.6558861578266493,
+      "method": "vanilla"
+    }
+  ]
+}
