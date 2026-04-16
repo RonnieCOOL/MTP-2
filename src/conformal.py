@@ -136,28 +136,6 @@ def aps_scores(
     softmax_scores: np.ndarray,
     true_labels: np.ndarray,
 ) -> np.ndarray:
-    """Compute APS nonconformity scores.
-
-    For each sample, sort the softmax probabilities in descending order
-    and accumulate them until the true class is reached.  The score is
-    the cumulative sum at that point::
-
-        s_i = Σ_{k=1}^{rank(y_i)} π_{(k)}
-
-    where π_{(k)} are the sorted probabilities.
-
-    Parameters
-    ----------
-    softmax_scores : np.ndarray
-        Shape ``(N, num_labels)``.
-    true_labels : np.ndarray
-        Shape ``(N,)``.
-
-    Returns
-    -------
-    np.ndarray
-        Shape ``(N,)`` — APS nonconformity scores.
-    """
     n, num_classes = softmax_scores.shape
     scores = np.zeros(n)
     for i in range(n):
